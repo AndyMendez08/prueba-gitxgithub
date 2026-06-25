@@ -1,2 +1,5 @@
 primera prueba creada para el commit 1
-agregado despues de rama 1 y antes de rama 2
+
+
+y tambien agregando cosas para cuando fusioner y haga merge 234
+
