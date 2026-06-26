@@ -1,5 +1,2 @@
-primera prueba creada para el commit 1
-
-
-y tambien agregando cosas para cuando fusioner y haga merge 234
+aca reiniciamos todo para empezar desde 0
 
